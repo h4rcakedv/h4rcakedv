@@ -1,33 +1,242 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="220" viewBox="0 0 495 220" role="img" aria-label="Shinigami Stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="260" viewBox="0 0 495 260" role="img" aria-label="Shinigami Hunter License Stats for @h4r_heavenly">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#1a1033"/>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1e"/>
+      <stop offset="52%" stop-color="#111036"/>
+      <stop offset="100%" stop-color="#1f1042"/>
     </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff79c6"/>
-      <stop offset="1" stop-color="#bd93f9"/>
+
+    <radialGradient id="glowTopLeft" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="avatarGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e1645" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="40%" stop-color="#6366f1"/>
+      <stop offset="75%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
     </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+
+    <linearGradient id="numGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="photoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101836"/>
+      <stop offset="100%" stop-color="#22164a"/>
+    </linearGradient>
+
+    <linearGradient id="hGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+
+    <linearGradient id="rankRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="auraBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4db8"/>
+      <stop offset="55%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="1.5" y="1.5" width="492" height="257" rx="15"/>
+    </clipPath>
   </defs>
-  <rect width="495" height="220" rx="12" fill="url(#bg)" stroke="#30363d"/>
-  <text x="24" y="38" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#ff79c6">Shinigami Stats</text>
-  <text x="24" y="60" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#c9d1d9">@h4r_heavenly · gabung 21 Jun 2025</text>
-  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" fill="#c9d1d9">
-    <text x="24" y="95">Riwayat</text>
-    <text x="200" y="95" font-weight="700" fill="#f0f6fc">11.909</text>
-    <text x="270" y="95">Bookmark</text>
-    <text x="430" y="95" font-weight="700" fill="#f0f6fc">134</text>
-    <text x="24" y="122">Komentar</text>
-    <text x="200" y="122" font-weight="700" fill="#f0f6fc">22</text>
-    <text x="270" y="122">Review</text>
-    <text x="430" y="122" font-weight="700" fill="#f0f6fc">0</text>
-    <text x="24" y="149">Aura</text>
-    <text x="200" y="149" font-weight="700" fill="#f0f6fc">46</text>
-    <text x="270" y="149">Peringkat</text>
-    <text x="430" y="149" font-weight="700" fill="#f0f6fc">#0</text>
+
+  <g clip-path="url(#cardClip)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="495" height="260" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="495" height="260" fill="url(#glowTopLeft)"/>
+    <rect x="0" y="0" width="495" height="260" fill="url(#glowRight)"/>
+
+    <!-- Subtle diagonal holographic sheen -->
+    <polygon points="240,0 325,0 175,260 90,260" fill="url(#sheenGrad)"/>
+    <polygon points="355,0 390,0 240,260 205,260" fill="url(#sheenGrad)"/>
+
+    <!-- Subtle background tech accents -->
+    <path d="M0 50 H495 M0 200 H495" stroke="#8b5cf6" stroke-opacity="0.06" stroke-width="1"/>
+    <path d="M124 50 V198" stroke="#8b5cf6" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Twinkling Stars (SMIL opacity animation) -->
+    <g fill="#e9d5ff">
+      <path d="M292,20 L293.3,23.2 L296.5,24.5 L293.3,25.8 L292,29 L290.7,25.8 L287.5,24.5 L290.7,23.2 Z">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+      </path>
+      <path d="M466,70 L467,72.5 L469.5,73.5 L467,74.5 L466,77 L465,74.5 L462.5,73.5 L465,72.5 Z" fill="#f9a8d4">
+        <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M188,24 L188.8,26 L190.8,26.8 L188.8,27.6 L188,29.6 L187.2,27.6 L185.2,26.8 L187.2,26 Z" fill="#93c5fd">
+        <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.1s" begin="1.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="384" cy="22" r="1.4" fill="#c4b5fd">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="446" cy="118" r="1.3" fill="#f472b6">
+        <animate attributeName="opacity" values="0.15;0.75;0.15" dur="3.8s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="28" cy="166" r="1.2" fill="#7dd3fc">
+        <animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M332,63 L332.9,65.1 L335,66 L332.9,66.9 L332,69 L331.1,66.9 L329,66 L331.1,65.1 Z" fill="#c4b5fd">
+        <animate attributeName="opacity" values="0.12;0.7;0.12" dur="4.1s" begin="1.9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Header -->
+    <text x="20" y="22" font-size="8.5" font-weight="700" letter-spacing="3.2" fill="#a78bfa">HUNTER LICENSE</text>
+    <text x="20" y="42" font-size="18.5" font-weight="800" letter-spacing="1.6" fill="url(#titleGrad)">SHINIGAMI</text>
+
+    <!-- Top-right subtle status chip -->
+    <rect x="389" y="18" width="86" height="20" rx="10" fill="#17143a" fill-opacity="0.88" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="401" cy="28" r="3" fill="#f472b6">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="410" y="31.5" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#e9d5ff">ID · ACTIVE</text>
+
+    <!-- Header divider line -->
+    <rect x="20" y="49" width="455" height="1.2" fill="url(#dividerGrad)"/>
+
+    <!-- Left Column: ID Photo Frame -->
+    <rect x="20" y="60" width="90" height="86" rx="10" fill="url(#photoBg)" stroke="#7c3aed" stroke-opacity="0.65" stroke-width="1.2"/>
+    <rect x="20" y="60" width="90" height="86" rx="10" fill="url(#avatarGlow)"/>
+
+    <!-- Subtle inner corner ticks in ID photo -->
+    <path d="M27,73 V67 H33 M103,73 V67 H97 M27,133 V139 H33 M103,133 V139 H97" fill="none" stroke="#c4b5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Large Initial H -->
+    <text x="65" y="119" text-anchor="middle" font-size="46" font-weight="800" fill="url(#hGrad)">H</text>
+
+    <!-- Subtle ID frame bottom bar -->
+    <rect x="36" y="133" width="58" height="2" rx="1" fill="#8b5cf6" fill-opacity="0.4"/>
+
+    <!-- Rank Badge Circle below photo -->
+    <circle cx="65" cy="167" r="14.5" fill="#141136" stroke="url(#rankRing)" stroke-width="2.2"/>
+    <circle cx="65" cy="167" r="11.5" fill="none" stroke="#a855f7" stroke-opacity="0.28" stroke-width="0.8"/>
+    <text x="65" y="172.5" text-anchor="middle" font-size="16" font-weight="800" fill="#f8fafc">E</text>
+    <text x="65" y="192" text-anchor="middle" font-size="8" font-weight="600" letter-spacing="0.2" fill="#c4b5fd">Menuju E-Rank</text>
+
+    <!-- Right Column: Username & Join Date -->
+    <text x="136" y="79" font-size="20" font-weight="800" letter-spacing="0.2" fill="#f8fafc">@h4r_heavenly</text>
+    <text x="136" y="94.5" font-size="10" font-weight="500" fill="#94a3b8">Gabung 21 Jun 2025</text>
+
+    <!-- Hero Stat Card: Riwayat 11.909 -->
+    <rect x="136" y="103" width="339" height="43" rx="9" fill="#121636" fill-opacity="0.9" stroke="#7c3aed" stroke-opacity="0.42" stroke-width="1"/>
+    <rect x="141" y="110" width="3" height="29" rx="1.5" fill="url(#auraBar)"/>
+    <text x="152" y="118.5" font-size="8.2" font-weight="700" letter-spacing="1.6" fill="#a78bfa">RIWAYAT</text>
+    <text x="152" y="139" font-size="25" font-weight="800" letter-spacing="0.4" fill="url(#numGrad)">11.909</text>
+
+    <!-- Decorative minimal diamond emblem inside hero card right -->
+    <g transform="translate(450, 124.5)" opacity="0.55">
+      <polygon points="0,-10 10,0 0,10 -10,0" fill="none" stroke="#a855f7" stroke-width="1.1"/>
+      <polygon points="0,-4.5 4.5,0 0,4.5 -4.5,0" fill="#f472b6" opacity="0.7"/>
+    </g>
+
+    <!-- Small Stats Grid (5 cells across 339px: 63px wide, 6px gap) -->
+    <g>
+      <!-- Bookmark 134 -->
+      <rect x="136" y="153" width="63" height="39" rx="7" fill="#101531" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="167.5" y="170.5" text-anchor="middle" font-size="14" font-weight="800" fill="#f1f5f9">134</text>
+      <text x="167.5" y="184" text-anchor="middle" font-size="8.2" font-weight="500" fill="#94a3b8">Bookmark</text>
+
+      <!-- Komentar 22 -->
+      <rect x="205" y="153" width="63" height="39" rx="7" fill="#101531" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="236.5" y="170.5" text-anchor="middle" font-size="14" font-weight="800" fill="#f1f5f9">22</text>
+      <text x="236.5" y="184" text-anchor="middle" font-size="8.2" font-weight="500" fill="#94a3b8">Komentar</text>
+
+      <!-- Review 0 -->
+      <rect x="274" y="153" width="63" height="39" rx="7" fill="#101531" fill-opacity="0.88" stroke="#4c1d95" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="305.5" y="170.5" text-anchor="middle" font-size="14" font-weight="800" fill="#cbd5e1">0</text>
+      <text x="305.5" y="184" text-anchor="middle" font-size="8.2" font-weight="500" fill="#94a3b8">Review</text>
+
+      <!-- Aura 46 -->
+      <rect x="343" y="153" width="63" height="39" rx="7" fill="#181236" fill-opacity="0.92" stroke="#db2777" stroke-opacity="0.48" stroke-width="0.9"/>
+      <text x="374.5" y="170.5" text-anchor="middle" font-size="14" font-weight="800" fill="#f472b6">46</text>
+      <text x="374.5" y="184" text-anchor="middle" font-size="8.2" font-weight="500" fill="#d8b4fe">Aura</text>
+
+      <!-- Peringkat #0 -->
+      <rect x="412" y="153" width="63" height="39" rx="7" fill="#131538" fill-opacity="0.92" stroke="#6366f1" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="443.5" y="170.5" text-anchor="middle" font-size="14" font-weight="800" fill="#c4b5fd">#0</text>
+      <text x="443.5" y="184" text-anchor="middle" font-size="8.2" font-weight="500" fill="#94a3b8">Peringkat</text>
+    </g>
+
+    <!-- Aura Progress Bar Section -->
+    <text x="20" y="210" font-size="9.2" font-weight="500" fill="#cbd5e1">454 aura lagi buat naik ke Hunter E-Rank</text>
+    <text x="475" y="210" text-anchor="end" font-size="9.2" font-weight="700" fill="#f472b6">46/500 · 9,2%</text>
+
+    <!-- Track (width 455px; 9.2% = 41.86px) -->
+    <rect x="20" y="216" width="455" height="8" rx="4" fill="#1b2040" stroke="#4c1d95" stroke-opacity="0.55" stroke-width="0.7"/>
+    <rect x="20" y="216" width="41.86" height="8" rx="4" fill="url(#auraBar)">
+      <animate attributeName="width" from="0" to="41.86" dur="1.4s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+    </rect>
+
+    <!-- Badges Chips Row (aligned flush x=20..475, gap=8px) -->
+    <g font-size="8.2" font-weight="600" text-anchor="middle">
+      <!-- Early Member -->
+      <rect x="20" y="232" width="76" height="17" rx="8.5" fill="#2c2110" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="0.85"/>
+      <text x="58" y="243.4" fill="#fcd34d">Early Member</text>
+
+      <!-- Librarian IV -->
+      <rect x="104" y="232" width="66" height="17" rx="8.5" fill="#0f2338" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="0.85"/>
+      <text x="137" y="243.4" fill="#7dd3fc">Librarian IV</text>
+
+      <!-- Sage V -->
+      <rect x="178" y="232" width="46" height="17" rx="8.5" fill="#0d2926" stroke="#2dd4bf" stroke-opacity="0.6" stroke-width="0.85"/>
+      <text x="201" y="243.4" fill="#5eead4">Sage V</text>
+
+      <!-- Manhwa Enthusiast -->
+      <rect x="232" y="232" width="99" height="17" rx="8.5" fill="#2d132e" stroke="#f472b6" stroke-opacity="0.6" stroke-width="0.85"/>
+      <text x="281.5" y="243.4" fill="#f9a8d4">Manhwa Enthusiast</text>
+
+      <!-- Awakened -->
+      <rect x="339" y="232" width="60" height="17" rx="8.5" fill="#20143b" stroke="#a855f7" stroke-opacity="0.65" stroke-width="0.85"/>
+      <text x="369" y="243.4" fill="#d8b4fe">Awakened</text>
+
+      <!-- Ice Breaker -->
+      <rect x="407" y="232" width="68" height="17" rx="8.5" fill="#13213e" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="0.85"/>
+      <text x="441" y="243.4" fill="#93c5fd">Ice Breaker</text>
+    </g>
+
+    <!-- Subtle inner hairline border -->
+    <rect x="5" y="5" width="485" height="250" rx="12.5" fill="none" stroke="#c4b5fd" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Outer glowing purple border -->
+    <rect x="1.5" y="1.5" width="492" height="257" rx="15" fill="none" stroke="#a855f7" stroke-opacity="0.22" stroke-width="3.2"/>
+    <rect x="1.5" y="1.5" width="492" height="257" rx="15" fill="none" stroke="url(#borderGrad)" stroke-width="1.35"/>
   </g>
-  <rect x="24" y="166" width="447" height="8" rx="4" fill="#21262d"/>
-  <rect x="24" y="166" width="41" height="8" rx="4" fill="url(#bar)"/>
-  <text x="24" y="195" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#8b949e">454 aura lagi buat naik ke Hunter E-Rank</text>
-  <text x="24" y="212" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Early Member · Librarian IV · Sage V · Manhwa Enthusiast · Awakened · Ice Breaker</text>
 </svg>
