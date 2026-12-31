@@ -29,11 +29,15 @@ Hobbies: Coding, Automation, Music
 
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/typescript-kawaii.svg" width="48" alt="typescript"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/javascript.svg" width="48" alt="javascript"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/python.svg" width="48" alt="python"/>
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nodejs-kawaii.svg" width="48" alt="nodejs"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/git.svg" width="48" alt="git"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/linux.svg" width="48" alt="linux"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nextjs-kawaii.svg" width="48" alt="nextjs"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/reactjs-kawaii.svg" width="48" alt="reactjs"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/tailwind-kawaii.svg" width="48" alt="tailwind"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/express-kawaii.svg" width="48" alt="express"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/hono-kawaii.svg" width="48" alt="hono"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cloudflare-kawaii.svg" width="48" alt="cloudflare"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/rust-kawaii.svg" width="48" alt="rust"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/replit-kawaii.svg" width="48" alt="replit"/>
 </div>
 
 <br/>
