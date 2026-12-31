@@ -41,3 +41,5 @@ Hobbies: Coding, Automation, Music
 <img src="./profile-summary-card-output/dark/1-repos-per-language.svg" width="380" alt="Repos per language"/>
 
 </div>
+
+<p align="center"><img align="top" alt="GitHub Stats" src="https://weebprofile.lucashdo.com/svg/7725dedf-fc2f-476c-ad18-2734be63c36b.svg" /></p>
