@@ -8,7 +8,7 @@
 muhar@localhost:~/my-profile$ neofetch
 ```
 
-<img align="left" src="https://github.com/kyiov.png" width="130px" style="border-radius: 10px; margin-right: 20px;"/>
+<img align="left" src="https://github.com/h4rcakedv.png" width="130px" style="border-radius: 10px; margin-right: 20px;"/>
 
 ```yaml
 My Profile
