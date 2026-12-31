@@ -166,7 +166,14 @@ function generateSvg(data) {
   const auraTargetLabel = String(data.auraTargetLabel ?? "Hunter E-Rank");
   const peringkat = Number(data.peringkat ?? 0);
   const lencana = Array.isArray(data.lencana) ? data.lencana : [];
-  const bookmarks = (Array.isArray(data.bookmarks) ? data.bookmarks : []).slice(0, 5);
+  const covers = (
+    Array.isArray(data.riwayatTeratas)
+      ? data.riwayatTeratas
+      : Array.isArray(data.bookmarks)
+        ? data.bookmarks
+        : []
+  ).slice(0, 5);
+  const sectionTitle = String(data.coverSectionTitle ?? "Riwayat Teratas");
 
   const auraPct = Math.max(0, Math.min(100, (aura / auraTarget) * 100));
   const auraBarWidth = 431;
@@ -197,14 +204,14 @@ function generateSvg(data) {
     })
     .join(" ");
 
-  const coverClips = bookmarks
+  const coverClips = covers
     .map((_, i) => {
       const x = 29 + i * 88;
       return `<clipPath id="covClip${i}"><rect x="${x.toFixed(1)}" y="310" width="79" height="110" rx="8"/></clipPath>`;
     })
     .join("");
 
-  const coversSvg = bookmarks
+  const coversSvg = covers
     .map((item, i) => {
       const x = 29 + i * 88;
       const coverUri = loadImageAsDataUri(item.cover);
@@ -304,14 +311,14 @@ ${buildBadgesSvg(lencana)}
   <!-- Subtle divider above covers -->
   <line x1="29" y1="281" x2="460" y2="281" stroke="#f1f5f9" stroke-width="1.5"/>
 
-  <!-- Section header for bookmark covers -->
+  <!-- Section header for top reading history covers -->
   <g>
     <path d="M35.5 295.8 C35.5 293.8 32.8 292.6 31.6 294.4 C30.4 292.6 27.7 293.8 27.7 295.8 C27.7 298.1 31.6 300.4 31.6 300.4 C31.6 300.4 35.5 298.1 35.5 295.8 Z" fill="#ee6c3b"/>
-    <text x="41" y="299" font-size="11.5" font-weight="800" fill="#ee6c3b">Bookmark Pilihan</text>
-    <text x="460" y="299" text-anchor="end" font-size="9.8" font-weight="600" fill="#94a3b8">${bookmarks.length} judul</text>
+    <text x="41" y="299" font-size="11.5" font-weight="800" fill="#ee6c3b">${escapeXml(sectionTitle)}</text>
+    <text x="460" y="299" text-anchor="end" font-size="9.8" font-weight="600" fill="#94a3b8">${covers.length} judul</text>
   </g>
 
-  <!-- Bookmark covers row -->
+  <!-- Reading history covers row -->
   <g>
     ${coversSvg}
   </g>

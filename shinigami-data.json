@@ -19,30 +19,30 @@
     "Awakened",
     "Ice Breaker"
   ],
-  "bookmarks": [
+  "riwayatTeratas": [
     {
-      "judul": "I Will Raise This Family!",
-      "label": "Raise Family",
+      "judul": "The Villainess Directs a RoFan",
+      "label": "Directs RoFan",
       "cover": "assets/shinigami/cover-1.jpg"
     },
     {
-      "judul": "Goblin Inc",
-      "label": "Goblin Inc",
+      "judul": "The Crazy Villain Regains His Sanity",
+      "label": "Crazy Villain",
       "cover": "assets/shinigami/cover-2.jpg"
     },
     {
-      "judul": "My Healing Skill Can Copy Anything so I Conquered the Abyss",
-      "label": "Healing Skill",
+      "judul": "The Young Werther's Fraudulent Marriage",
+      "label": "Young Werther",
       "cover": "assets/shinigami/cover-3.jpg"
     },
     {
-      "judul": "Mount Hua Sect's Genius Phantom Swordsman",
-      "label": "Mount Hua",
+      "judul": "The Jaegal Clan's Son-in-Law for a Bowl of Jjajangmyeon",
+      "label": "Jaegal Clan",
       "cover": "assets/shinigami/cover-4.jpg"
     },
     {
-      "judul": "The Return of The Disaster Class Hero",
-      "label": "Disaster Hero",
+      "judul": "The Villainess's Blind Date Is Too Perfect",
+      "label": "Blind Date",
       "cover": "assets/shinigami/cover-5.jpg"
     }
   ]
