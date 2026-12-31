@@ -52,3 +52,7 @@ Hobbies: Coding, Automation, Music
 
 </div>
 
+
+<div align="center">
+<img src="./shinigami-stats.svg" width="495" alt="Shinigami Stats"/>
+</div>
