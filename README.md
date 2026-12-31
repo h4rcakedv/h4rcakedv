@@ -38,7 +38,6 @@ Hobbies: Coding, Automation, Music
 <br/>
 
 <img src="./profile-summary-card-output/dark/3-stats.svg" width="380" alt="Stats"/>
-<img src="./profile-summary-card-output/dark/1-repos-per-language.svg" width="380" alt="Repos per language"/>
 
 </div>
 
